@@ -1,0 +1,1815 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>الشروط والأركان في فقه العبادات</title>
+<style>
+@font-face{font-family:'Amiri';src:url('fonts/amiri-regular.ttf');font-weight:400;font-display:swap}
+@font-face{font-family:'Amiri';src:url('fonts/amiri-bold.ttf');font-weight:700;font-display:swap}
+@font-face{font-family:'Scheherazade';src:url('fonts/scheherazade.ttf');font-display:swap}
+@font-face{font-family:'Cairo';src:url('fonts/cairo.ttf');font-display:swap}
+@font-face{font-family:'Classic';src:url('fonts/classic.ttf');font-display:swap}
+@font-face{font-family:'Display';src:url('fonts/display.ttf');font-display:swap}
+@font-face{font-family:'Ruqaa';src:url('fonts/ruqaa.woff2');font-display:swap}
+
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{
+  /* Default: Royal Emerald & Gold (Dark Luxury) */
+  --bg:#061412;
+  --bg2:#0b211d;
+  --surface:#0e2823;
+  --card:rgba(16,44,38,.78);
+  --bar:rgba(8,26,22,.88);
+  --fg:#eee9dc;
+  --muted:#a6b8b0;
+  --ac:#e2b85f;
+  --ac2:#38c7a3;
+  --ac-soft:rgba(226,184,95,.14);
+  --border:rgba(226,184,95,.22);
+  --border2:rgba(255,255,255,.10);
+  --shadow:0 10px 30px rgba(0,0,0,.45);
+  --hl-bg:rgba(226,184,95,.24);
+  --tts-bg:rgba(56,199,163,.30);
+  --cov-1:#0d3b32;
+  --cov-2:#051814;
+  --cov-gold:#e5be69;
+  --ui-font:'Cairo','Amiri',sans-serif;
+  --read-font:'Amiri',serif;
+  --read-size:20px;
+  --read-lh:1.95;
+  --gold-grad:linear-gradient(135deg,#f3d88e,#d4a242);
+  --btn-fg:#121b17;
+  color-scheme:dark;
+}
+body.theme-navy{
+  --bg:#080e1c;--bg2:#0f1930;--surface:#13203d;--card:rgba(20,32,60,.78);
+  --bar:rgba(10,17,34,.90);--fg:#eaedf6;--muted:#a4b0c9;--ac:#efc872;--ac2:#60a5fa;
+  --ac-soft:rgba(239,200,114,.14);--border:rgba(239,200,114,.22);--border2:rgba(255,255,255,.11);
+  --cov-1:#14284e;--cov-2:#070e1d;--hl-bg:rgba(239,200,114,.24);--tts-bg:rgba(96,165,250,.30);
+  color-scheme:dark;
+}
+body.theme-amber{
+  --bg:#140d09;--bg2:#211610;--surface:#2a1c14;--card:rgba(46,30,21,.78);
+  --bar:rgba(24,15,10,.90);--fg:#f3e8d8;--muted:#c3ae95;--ac:#f0b660;--ac2:#e28e50;
+  --ac-soft:rgba(240,182,96,.15);--border:rgba(240,182,96,.24);--border2:rgba(255,255,255,.10);
+  --cov-1:#3b1f14;--cov-2:#150a06;--hl-bg:rgba(240,182,96,.26);--tts-bg:rgba(226,142,80,.32);
+  color-scheme:dark;
+}
+body.theme-sepia{
+  --bg:#f4ead5;--bg2:#ece0c4;--surface:#faf3e3;--card:rgba(252,246,232,.92);
+  --bar:rgba(242,231,206,.94);--fg:#2f2214;--muted:#6f5a40;--ac:#8b4513;--ac2:#0f6b56;
+  --ac-soft:rgba(139,69,19,.10);--border:rgba(139,69,19,.24);--border2:rgba(70,45,20,.12);
+  --shadow:0 8px 24px rgba(70,45,20,.14);--cov-1:#542617;--cov-2:#28100a;
+  --hl-bg:rgba(218,165,32,.26);--tts-bg:rgba(15,107,86,.20);--btn-fg:#fff;
+  --gold-grad:linear-gradient(135deg,#9a541e,#743a0f);
+  color-scheme:light;
+}
+body.theme-day{
+  --bg:#f7f6f2;--bg2:#efede6;--surface:#ffffff;--card:rgba(255,255,255,.96);
+  --bar:rgba(255,255,255,.94);--fg:#1a2220;--muted:#5a6964;--ac:#0f6b56;--ac2:#b58425;
+  --ac-soft:rgba(15,107,86,.10);--border:rgba(15,107,86,.22);--border2:rgba(0,0,0,.09);
+  --shadow:0 8px 24px rgba(0,0,0,.08);--cov-1:#10463b;--cov-2:#07231d;
+  --hl-bg:rgba(235,190,70,.30);--tts-bg:rgba(15,107,86,.18);--btn-fg:#fff;
+  --gold-grad:linear-gradient(135deg,#127b63,#0b5444);
+  color-scheme:light;
+}
+
+html,body{height:100%;background:var(--bg);color:var(--fg);font-family:var(--ui-font);overflow:hidden}
+button,input,textarea{font-family:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer;position:relative;overflow:hidden}
+button:active{transform:scale(.96)}
+
+/* Ripple */
+.rip{position:absolute;border-radius:50%;width:12px;height:12px;background:rgba(255,255,255,.28);transform:translate(-50%,-50%) scale(1);animation:rip .5s ease-out forwards;pointer-events:none}
+@keyframes rip{to{transform:translate(-50%,-50%) scale(18);opacity:0}}
+
+/* Dimmer */
+#dimmer{position:fixed;inset:0;background:#000;opacity:0;pointer-events:none;z-index:90}
+
+/* Toast */
+#toast{
+  position:fixed;top:76px;left:50%;transform:translateX(-50%) translateY(-10px);
+  background:var(--surface);color:var(--fg);border:1px solid var(--border);
+  padding:9px 18px;border-radius:24px;font-size:13px;font-weight:700;
+  box-shadow:var(--shadow);z-index:95;opacity:0;pointer-events:none;
+  transition:opacity .2s,transform .2s;white-space:nowrap;max-width:90vw;overflow:hidden;text-overflow:ellipsis;
+}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* Views */
+.view{position:fixed;inset:0;display:none;overflow:hidden}
+.view.active{display:flex;flex-direction:column}
+
+/* ====== COVER VIEW ====== */
+#coverView{
+  background:radial-gradient(circle at 50% 25%,var(--cov-1),var(--cov-2) 82%);
+  padding:16px;align-items:center;justify-content:center;overflow-y:auto;
+}
+.book-cover{
+  width:100%;max-width:410px;min-height:86vh;max-height:760px;
+  border-radius:20px 8px 8px 20px;
+  background:
+    radial-gradient(circle at 50% 20%,rgba(229,190,105,.16),transparent 58%),
+    linear-gradient(155deg,rgba(255,255,255,.07),rgba(0,0,0,.22));
+  border:2px solid var(--cov-gold);
+  outline:1px solid rgba(229,190,105,.45);
+  outline-offset:-12px;
+  box-shadow:-6px 6px 0 #cfc3a4,-7px 7px 0 #5b5240,-12px 14px 0 #050a0a,0 26px 60px rgba(0,0,0,.7),inset -18px 0 26px -10px rgba(0,0,0,.55),inset -20px 0 0 -18px rgba(255,255,255,.28);
+  padding:32px 24px 26px;
+  display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;
+  position:relative;color:#f5ebd2;
+}
+.cov-corner{position:absolute;width:48px;height:48px;pointer-events:none;opacity:.85}
+.cov-corner.tl{top:16px;left:16px}
+.cov-corner.tr{top:16px;right:16px;transform:scaleX(-1)}
+.cov-corner.bl{bottom:16px;left:16px;transform:scaleY(-1)}
+.cov-corner.br{bottom:16px;right:16px;transform:scale(-1,-1)}
+.cov-badge{
+  display:inline-flex;align-items:center;gap:6px;
+  border-block:1px solid rgba(229,190,105,.55);
+  padding:4px 16px;font-size:12px;color:var(--cov-gold);letter-spacing:.3px;
+}
+.cov-title{font-family:'Ruqaa','Amiri',serif;font-size:clamp(30px,8.2vw,42px);line-height:1.55;color:#f4d382;text-shadow:0 2px 0 #7a581c,0 8px 20px rgba(0,0,0,.6);margin:8px 0 2px}
+.cov-sub{font-family:'Ruqaa','Amiri',serif;font-size:clamp(21px,5.6vw,27px);line-height:1.6;color:#f8eed5}
+.cov-plaque{
+  display:inline-block;margin-top:8px;padding:4px 22px;
+  border:1px solid rgba(229,190,105,.65);border-radius:30px;
+  background:rgba(229,190,105,.12);font-family:'Amiri',serif;font-size:17px;color:#f4d382;
+}
+.cov-orn{color:var(--cov-gold);font-size:18px;letter-spacing:8px;margin:4px 0;opacity:.9}
+.cov-author{font-family:'Amiri',serif;font-size:15px;color:#d6ccb5;line-height:1.9}
+.cov-author b{display:block;font-size:19px;color:#f4d382;font-weight:700}
+.cov-actions{width:100%;display:flex;flex-direction:column;gap:9px;margin-top:10px}
+.btn-gold{
+  width:100%;padding:13px 20px;border-radius:16px;
+  background:linear-gradient(180deg,#f5da93,#d4a242);color:#141a16;
+  font-size:16px;font-weight:700;
+  box-shadow:0 4px 0 #8a641d,0 12px 24px rgba(0,0,0,.35);
+}
+.btn-gold:active{transform:translateY(2px);box-shadow:0 2px 0 #8a641d}
+.btn-ghost{
+  width:100%;padding:10px 16px;border-radius:14px;
+  background:rgba(255,255,255,.08);border:1px solid rgba(229,190,105,.42);
+  color:#f5ebd2;font-size:14px;font-weight:600;
+}
+.cov-dev{font-size:12px;color:rgba(245,235,210,.78);margin-top:6px;line-height:1.6}
+.cov-dev b{color:#f4d382}
+
+/* ====== HOME VIEW ====== */
+#homeView{background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch}
+.home-header{
+  position:sticky;top:0;z-index:10;
+  background:var(--bar);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border2);
+  padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:8px;
+}
+.home-header .brand{display:flex;align-items:center;gap:8px;min-width:0}
+.home-header .brand-ico{
+  width:34px;height:34px;border-radius:10px;background:var(--ac-soft);border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;color:var(--ac);flex:none;font-size:17px;
+}
+.home-header h1{font-size:15px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--fg)}
+.hdr-btns{display:flex;gap:4px;flex:none}
+.icon-btn{
+  width:38px;height:38px;border-radius:12px;background:var(--ac-soft);border:1px solid var(--border2);
+  color:var(--ac);display:flex;align-items:center;justify-content:center;
+}
+.icon-btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+
+.home-body{padding:14px 14px 40px;max-width:760px;margin:0 auto;width:100%}
+.hero-card{
+  background:linear-gradient(145deg,var(--surface),var(--bg2));
+  border:1px solid var(--border);border-radius:20px;padding:18px 16px;
+  box-shadow:var(--shadow);position:relative;overflow:hidden;margin-bottom:14px;
+}
+.hero-card::before{
+  content:"❖";position:absolute;top:-12px;left:14px;font-size:90px;color:var(--ac);opacity:.06;pointer-events:none;
+}
+.hero-title{font-family:'Amiri',serif;font-size:21px;font-weight:700;color:var(--ac);line-height:1.5;margin-bottom:4px}
+.hero-author{font-size:13px;color:var(--muted);margin-bottom:12px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.stat-pill{
+  font-size:11.5px;padding:4px 10px;border-radius:20px;background:var(--ac-soft);
+  border:1px solid var(--border);color:var(--fg);font-weight:600;
+}
+.hero-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.act-primary{
+  padding:11px 12px;border-radius:13px;background:var(--gold-grad);color:var(--btn-fg);
+  font-size:13.5px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:6px;
+  box-shadow:0 4px 14px rgba(0,0,0,.22);
+}
+.act-sec{
+  padding:11px 12px;border-radius:13px;background:var(--ac-soft);border:1px solid var(--border);
+  color:var(--fg);font-size:13.5px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:6px;
+}
+.quick-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px}
+.q-tile{
+  background:var(--card);border:1px solid var(--border2);border-radius:14px;
+  padding:10px 4px;display:flex;flex-direction:column;align-items:center;gap:5px;
+  font-size:11.5px;font-weight:600;color:var(--fg);box-shadow:0 4px 12px rgba(0,0,0,.1);
+}
+.q-tile .qi{font-size:19px}
+
+.search-wrap{position:relative;margin-bottom:14px}
+.search-wrap input{
+  width:100%;padding:12px 42px 12px 14px;border-radius:14px;
+  background:var(--card);border:1px solid var(--border);
+  font-size:14.5px;color:var(--fg);outline:none;
+}
+.search-wrap input::placeholder{color:var(--muted)}
+.search-wrap .si{position:absolute;right:14px;top:50%;transform:translateY(-50%);color:var(--ac);pointer-events:none;font-size:17px}
+.search-results{margin-bottom:14px;display:none}
+.search-results.show{display:block}
+
+/* Progress card */
+.prog-card{
+  background:var(--card);border:1px solid var(--border2);border-radius:16px;
+  padding:12px 14px;margin-bottom:14px;display:flex;align-items:center;justify-content:space-between;gap:12px;
+}
+.prog-info{flex:1;min-width:0}
+.prog-top{display:flex;justify-content:space-between;font-size:12.5px;font-weight:700;margin-bottom:6px;color:var(--fg)}
+.prog-bar{height:7px;border-radius:6px;background:rgba(128,128,128,.22);overflow:hidden}
+.prog-bar i{display:block;height:100%;background:var(--gold-grad);border-radius:6px;transition:width .3s}
+.streak-badge{
+  text-align:center;padding:6px 10px;border-radius:12px;background:var(--ac-soft);border:1px solid var(--border);flex:none;
+}
+.streak-badge b{display:block;font-size:17px;color:var(--ac);line-height:1.1}
+.streak-badge small{font-size:10px;color:var(--muted)}
+
+/* Section Accordion Cards */
+.sec-heading{display:flex;align-items:center;justify-content:space-between;margin:10px 2px 10px}
+.sec-heading h2{font-size:15.5px;font-weight:700;color:var(--ac)}
+.sec-heading span{font-size:12px;color:var(--muted)}
+.sec-card{
+  background:var(--card);border:1px solid var(--border2);border-radius:16px;
+  margin-bottom:10px;overflow:hidden;box-shadow:0 4px 16px rgba(0,0,0,.1);
+}
+.sec-head{
+  width:100%;padding:13px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:right;
+}
+.sec-head-right{display:flex;align-items:center;gap:10px;min-width:0;flex:1}
+.sec-num{
+  width:36px;height:36px;border-radius:11px;background:var(--ac-soft);border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;color:var(--ac);font-family:'Amiri',serif;font-weight:700;font-size:16px;flex:none;
+}
+.sec-titles{min-width:0}
+.sec-titles h3{font-family:'Amiri',serif;font-size:18px;color:var(--fg);font-weight:700;line-height:1.3}
+.sec-titles p{font-size:11.5px;color:var(--muted);margin-top:2px}
+.sec-chev{color:var(--ac);font-size:14px;transition:transform .2s;flex:none}
+.sec-card.open .sec-chev{transform:rotate(180deg)}
+.sec-list{display:none;border-top:1px solid var(--border2);padding:6px 10px 10px}
+.sec-card.open .sec-list{display:block}
+.bab-label{
+  font-family:'Amiri',serif;font-size:15px;font-weight:700;color:var(--ac);
+  margin:10px 4px 4px;padding-bottom:3px;border-bottom:1px dashed var(--border);
+}
+.topic-row{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:9px 10px;border-radius:11px;margin-top:4px;text-align:right;
+  background:rgba(128,128,128,.07);border:1px solid transparent;
+}
+.topic-row:active{border-color:var(--border);background:var(--ac-soft)}
+.topic-row .tr-title{font-size:13.5px;font-weight:600;color:var(--fg);line-height:1.45}
+.topic-row .tr-meta{font-size:11px;color:var(--ac);white-space:nowrap;flex:none}
+
+/* Developer Card */
+.dev-card{
+  background:linear-gradient(145deg,var(--surface),var(--bg2));
+  border:1px solid var(--border);border-radius:18px;padding:16px;margin-top:16px;text-align:center;
+}
+.dev-card .dev-label{font-size:12px;color:var(--muted);margin-bottom:4px}
+.dev-card .dev-name{font-size:16px;font-weight:700;color:var(--ac);margin-bottom:12px}
+.wa-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:10px 22px;border-radius:26px;background:#1da851;color:#fff;
+  font-size:14px;font-weight:700;box-shadow:0 6px 16px rgba(29,168,81,.32);text-decoration:none;
+}
+.wa-btn svg{width:19px;height:19px;fill:currentColor}
+
+/* ====== READER VIEW ====== */
+#readerView{background:var(--bg)}
+#topBar,#botBar{
+  position:fixed;left:10px;right:10px;z-index:20;
+  display:flex;align-items:center;justify-content:space-between;gap:2px;
+  background:var(--bar);backdrop-filter:blur(14px);
+  border:1px solid var(--border);border-radius:24px;padding:4px 6px;
+  box-shadow:var(--shadow);transition:transform .25s ease,opacity .25s ease;
+}
+#topBar{top:8px}
+#botBar{bottom:10px}
+body.zen #topBar{transform:translateY(-130%);opacity:0;pointer-events:none}
+body.zen #botBar{transform:translateY(130%);opacity:0;pointer-events:none}
+#topBar button,#botBar button{
+  flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+  padding:7px 2px;border-radius:16px;font-size:10.5px;font-weight:600;color:var(--fg);min-width:0;
+}
+#topBar button svg,#botBar button svg{
+  width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round;
+}
+#topBar button.on,#botBar button.on{color:var(--ac);background:var(--ac-soft)}
+#pageSlider{flex:2.6;accent-color:var(--ac);height:6px;margin:0 6px}
+#pageBadge{flex:none!important;min-width:54px;font-size:11px!important;line-height:1.25;color:var(--ac)!important;background:var(--ac-soft);padding:5px 8px!important}
+
+#readerArea{
+  position:fixed;inset:0;overflow-y:auto;overflow-x:hidden;
+  padding:72px 0 88px;font-family:var(--read-font);font-size:var(--read-size);line-height:var(--read-lh);
+  -webkit-overflow-scrolling:touch;scroll-padding-top:76px;
+}
+#readerArea.flip{
+  display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;
+  padding:0;scroll-behavior:auto;
+}
+.pg{
+  min-height:calc(100vh - 160px);padding:16px 18px 26px;max-width:780px;margin:0 auto 14px;
+  background:var(--surface);border-block:1px solid var(--border2);display:flex;flex-direction:column;
+  position:relative;content-visibility:auto;contain-intrinsic-size:auto 760px;
+}
+#readerArea.flip .pg{
+  flex:0 0 100%;max-width:none;height:100%;min-height:0;overflow-y:auto;margin:0;
+  scroll-snap-align:start;scroll-snap-stop:always;padding:78px 18px 96px;border:0;border-left:1px solid var(--border2);
+  transform-origin:center center;will-change:transform,opacity;
+}
+.pg-hdr{
+  display:flex;align-items:center;gap:8px;margin-bottom:14px;
+  font-family:var(--ui-font);font-size:12px;font-weight:700;color:var(--muted);
+}
+.pg-hdr .pg-sec{
+  border:1px solid var(--border);background:var(--ac-soft);color:var(--ac);
+  border-radius:16px;padding:2px 11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:65%;
+}
+.pg-hdr i{flex:1;border-top:2px double var(--border)}
+.pg-hdr .pg-num{
+  border:1px solid var(--border2);background:rgba(128,128,128,.08);
+  padding:2px 9px;border-radius:8px;color:var(--fg);white-space:nowrap;
+}
+
+.blk-h{
+  font-family:'Ruqaa','Amiri',serif;font-size:1.45em;color:var(--ac);text-align:center;
+  padding:10px 14px;margin:6px 0 14px;border-block:2px solid var(--border);
+  background:var(--ac-soft);border-radius:12px;line-height:1.5;
+}
+.blk-b{
+  text-align:center;font-size:1.15em;font-weight:700;color:var(--ac2);
+  margin:12px 0 10px;padding:6px 12px;border:1px solid var(--border2);border-radius:12px;
+  background:rgba(128,128,128,.06);
+}
+.blk-s{
+  font-size:1.08em;font-weight:700;color:var(--ac);margin:14px 0 8px;
+  display:flex;align-items:baseline;flex-wrap:wrap;gap:6px;
+}
+.blk-s::before{content:"◆";font-size:.72em;color:var(--ac2)}
+.blk-sub{
+  font-size:1em;font-weight:700;color:var(--ac2);margin:10px 0 6px;padding-inline-start:6px;
+}
+.blk-p{margin-bottom:.65em;text-align:justify;line-height:inherit}
+.blk-c{text-align:center;margin-bottom:.4em;font-weight:700;color:var(--ac)}
+.blk-li{
+  display:flex;align-items:flex-start;gap:8px;margin-bottom:.52em;padding:2px 4px;border-radius:8px;
+}
+.blk-li .li-n{color:var(--ac);font-weight:700;flex:none;min-width:1.6em}
+.blk-li .li-t{flex:1;text-align:justify}
+.blk-note{
+  margin:6px 0 10px;padding:8px 12px;border-right:3px solid var(--ac);
+  background:var(--ac-soft);border-radius:8px;font-size:.96em;
+}
+.blk-table{width:100%;border-collapse:collapse;margin:10px 0 14px;font-size:.88em;border-radius:10px;overflow:hidden}
+.blk-table th{background:var(--ac-soft);color:var(--ac);border:1px solid var(--border);padding:7px 6px;font-weight:700}
+.blk-table td{border:1px solid var(--border2);padding:7px 6px;text-align:center}
+.blk-table tr:nth-child(even) td{background:rgba(128,128,128,.05)}
+
+.fn-ref{
+  color:var(--ac);font-family:var(--ui-font);font-size:.72em;font-weight:700;
+  cursor:pointer;padding:0 3px;vertical-align:super;
+}
+.pg-foot{
+  margin-top:auto;padding-top:14px;font-size:.74em;line-height:1.75;color:var(--muted);
+}
+.pg-foot::before{content:"";display:block;width:45%;border-top:1px solid var(--border);margin-bottom:8px}
+.fn-item{margin-bottom:4px;padding:2px 6px;border-radius:6px}
+.fn-item b{color:var(--ac);cursor:pointer;padding-inline-end:4px}
+.pg-orn{text-align:center;color:var(--ac);letter-spacing:6px;margin:12px 0 4px;opacity:.7;font-size:.9em}
+
+.hl{background:var(--hl-bg)!important;border-radius:8px}
+.hit{animation:pulseHit 1.5s ease}
+@keyframes pulseHit{0%,100%{background:transparent}25%{background:var(--hl-bg)}}
+.tts-hl-wrap{position:absolute;inset:0;pointer-events:none;z-index:2;opacity:0;transition:opacity .25s}
+.tts-hl-wrap i{position:absolute;background:var(--tts-bg);border-radius:5px}
+
+/* Topic nav footer inside topic mode */
+.topic-nav{
+  display:flex;gap:10px;margin-top:20px;padding-top:14px;border-top:1px dashed var(--border);
+  font-family:var(--ui-font);
+}
+.topic-nav button{
+  flex:1;padding:11px 10px;border-radius:12px;background:var(--ac-soft);border:1px solid var(--border);
+  color:var(--fg);font-size:13px;font-weight:700;
+}
+.topic-nav button:disabled{opacity:.38}
+
+/* ====== FLOATING PILLS (TTS & AUTO SCROLL) ====== */
+.float-pill{
+  position:fixed;left:12px;right:12px;bottom:84px;z-index:25;
+  display:none;align-items:center;gap:4px;padding:5px 8px;border-radius:26px;
+  background:var(--bar);backdrop-filter:blur(14px);
+  border:1px solid var(--ac);box-shadow:var(--shadow);font-family:var(--ui-font);
+}
+.float-pill.show{display:flex}
+.float-pill.pill2{bottom:142px}
+body.zen .float-pill{bottom:14px}
+body.zen .float-pill.pill2{bottom:70px}
+.float-pill span{flex:1;text-align:center;font-size:12.5px;font-weight:700;color:var(--fg);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.float-pill button{
+  width:38px;height:38px;border-radius:50%;background:var(--ac-soft);border:1px solid var(--border2);
+  font-size:16px;color:var(--ac);flex:none;display:flex;align-items:center;justify-content:center;
+}
+.float-pill.mini{left:auto;right:12px;width:auto}
+.float-pill.mini > *:not(.mn){display:none}
+
+/* Pinch zoom badge */
+#zoomBadge{
+  position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);
+  background:var(--bar);border:1px solid var(--ac);color:var(--ac);
+  padding:10px 20px;border-radius:20px;font-size:16px;font-weight:700;
+  z-index:85;display:none;pointer-events:none;box-shadow:var(--shadow);
+}
+
+/* ====== BOTTOM SHEET ====== */
+#sheetOverlay{position:fixed;inset:0;background:rgba(0,0,0,.52);z-index:50;display:none;backdrop-filter:blur(2px)}
+#sheetOverlay.show{display:block}
+#sheet{
+  position:fixed;left:0;right:0;bottom:0;max-height:84vh;z-index:51;
+  background:var(--surface);border-top:1px solid var(--border);
+  border-radius:26px 26px 0 0;padding:10px 14px 22px;overflow-y:auto;
+  box-shadow:0 -12px 40px rgba(0,0,0,.5);display:none;
+  animation:sheetUp .24s cubic-bezier(.2,.9,.3,1);
+}
+#sheet.show{display:block}
+@keyframes sheetUp{from{transform:translateY(40%);opacity:0}to{transform:translateY(0);opacity:1}}
+.sheet-handle{width:42px;height:4px;border-radius:4px;background:rgba(128,128,128,.4);margin:0 auto 10px}
+.sheet-hdr{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid var(--border2)}
+.sheet-hdr h3{font-size:16px;color:var(--ac);font-weight:700}
+.sheet-close{
+  padding:6px 14px;border-radius:16px;background:var(--ac-soft);border:1px solid var(--border2);
+  font-size:12.5px;font-weight:700;color:var(--fg);
+}
+.s-box{
+  background:var(--card);border:1px solid var(--border2);border-radius:16px;
+  padding:12px;margin-bottom:10px;
+}
+.s-box h4{font-size:13px;color:var(--ac);margin-bottom:8px;font-weight:700}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{
+  flex:1;min-width:68px;padding:9px 6px;border-radius:11px;
+  background:rgba(128,128,128,.12);border:1px solid var(--border2);
+  font-size:12.5px;font-weight:600;color:var(--fg);
+}
+.seg button.on{background:var(--gold-grad);color:var(--btn-fg);border-color:transparent;font-weight:700}
+.s-item{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:12px;border-radius:14px;background:var(--card);border:1px solid var(--border2);
+  margin-bottom:8px;text-align:right;font-size:14px;color:var(--fg);
+}
+.s-item small{color:var(--ac);font-size:11.5px;white-space:nowrap;flex:none}
+.s-item.highlight-btn{background:var(--gold-grad);color:var(--btn-fg);font-weight:700;border:0;justify-content:center}
+.s-input,.s-textarea{
+  width:100%;padding:10px 12px;border-radius:12px;
+  background:var(--bg);border:1px solid var(--border);color:var(--fg);font-size:14px;outline:none;margin-top:6px;
+}
+.s-range{width:100%;accent-color:var(--ac);margin-top:6px}
+mark{background:rgba(240,198,90,.42);color:inherit;border-radius:4px;padding:0 2px}
+
+/* Quotes & Quiz Cards */
+.quote-card{
+  background:var(--card);border:1px solid var(--border);border-radius:16px;
+  padding:14px;margin-bottom:10px;position:relative;
+}
+.quote-card .qt{font-family:'Amiri',serif;font-size:18px;line-height:1.85;color:var(--fg);margin-bottom:8px}
+.quote-card .qs{font-size:12px;color:var(--ac);margin-bottom:10px;font-weight:600}
+.quote-card .qa{display:flex;gap:6px}
+.quote-card .qa button{
+  flex:1;padding:7px;border-radius:10px;background:var(--ac-soft);border:1px solid var(--border2);
+  font-size:12px;font-weight:700;color:var(--fg);
+}
+.quiz-q{font-family:'Amiri',serif;font-size:21px;color:var(--ac);text-align:center;line-height:1.6;margin:6px 0 8px}
+.quiz-meta{text-align:center;font-size:12px;color:var(--muted);margin-bottom:12px}
+.quiz-ans{
+  background:var(--bg);border:1px solid var(--border2);border-radius:14px;padding:12px;
+  margin:10px 0;font-family:'Amiri',serif;font-size:18px;line-height:1.9;
+}
+.quiz-ans p{margin-bottom:4px}
+
+@media(min-width:720px){
+  #sheet{left:50%;right:auto;transform:translateX(-50%);width:560px;border-radius:26px 26px 0 0}
+}
+@media(orientation:landscape){
+  .book-cover{min-height:auto;max-height:92vh;padding:18px 24px}
+  .cov-title{font-size:28px}.cov-sub{font-size:18px}
+}
+</style>
+</head>
+<body class="theme-emerald">
+
+<!-- ===== 1. LUXURY BOOK COVER ===== -->
+<section id="coverView" class="view active">
+  <div class="book-cover">
+    <svg class="cov-corner tl" viewBox="0 0 60 60" fill="none" stroke="#e5be69" stroke-width="1.6"><path d="M4 56V4h52M12 56V12h44M4 22c14-2 20-8 18-18M20 20l10 10M12 12l24 24" opacity=".8"/><circle cx="12" cy="12" r="3" fill="#e5be69"/></svg>
+    <svg class="cov-corner tr" viewBox="0 0 60 60" fill="none" stroke="#e5be69" stroke-width="1.6"><path d="M4 56V4h52M12 56V12h44M4 22c14-2 20-8 18-18M20 20l10 10M12 12l24 24" opacity=".8"/><circle cx="12" cy="12" r="3" fill="#e5be69"/></svg>
+    <svg class="cov-corner bl" viewBox="0 0 60 60" fill="none" stroke="#e5be69" stroke-width="1.6"><path d="M4 56V4h52M12 56V12h44M4 22c14-2 20-8 18-18M20 20l10 10M12 12l24 24" opacity=".8"/><circle cx="12" cy="12" r="3" fill="#e5be69"/></svg>
+    <svg class="cov-corner br" viewBox="0 0 60 60" fill="none" stroke="#e5be69" stroke-width="1.6"><path d="M4 56V4h52M12 56V12h44M4 22c14-2 20-8 18-18M20 20l10 10M12 12l24 24" opacity=".8"/><circle cx="12" cy="12" r="3" fill="#e5be69"/></svg>
+
+    <div class="cov-badge">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيمِ</div>
+
+    <div>
+      <div class="cov-orn">❖ ۞ ❖</div>
+      <h1 class="cov-title">الشروط والأركان</h1>
+      <div class="cov-sub">والواجبات والمستحبات</div>
+      <div class="cov-plaque">في فقه العبادات</div>
+      <div class="cov-orn" style="margin-top:10px">─── ✦ ───</div>
+    </div>
+
+    <div class="cov-author">
+      جمعه ورتبه
+      <b>أبو محمد أحمد بن محمد المهدي</b>
+      تقديم أبي المنذر
+      <b>فؤاد بن محسن الثلايا</b>
+    </div>
+
+    <div class="cov-actions">
+      <button id="covStartBtn" class="btn-gold">ابدأ القراءة</button>
+      <button id="covHomeBtn" class="btn-ghost">الأقسام والفهرس</button>
+      <div class="cov-dev"><b>اعداد وتطوير محمد عبدالرحمن غياث</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 2. HOME / SECTIONS VIEW ===== -->
+<section id="homeView" class="view">
+  <div class="home-header">
+    <div class="brand">
+      <div class="brand-ico">۞</div>
+      <h1>الشروط والأركان في فقه العبادات</h1>
+    </div>
+    <div class="hdr-btns">
+      <button class="icon-btn" id="homeThemeBtn" aria-label="تغيير المظهر">
+        <svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn" id="homeCoverBtn" aria-label="الغلاف">
+        <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 016.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="home-body">
+    <div class="hero-card">
+      <div class="hero-title">الشروط والأركان والواجبات والمستحبات في فقه العبادات</div>
+      <div class="hero-author">جمعه ورتبه: أبو محمد أحمد بن محمد المهدي • تقديم الشيخ فؤاد بن محسن الثلايا</div>
+      <div class="hero-stats" id="heroStats"></div>
+      <div class="hero-actions">
+        <button id="homeContinueBtn" class="act-primary">▶ متابعة القراءة</button>
+        <button id="homeFullBookBtn" class="act-sec">📖 قراءة الكتاب كاملاً</button>
+      </div>
+    </div>
+
+    <div class="prog-card">
+      <div class="prog-info">
+        <div class="prog-top"><span>تقدّمك في الكتاب</span><span id="homeProgPct">٠٪</span></div>
+        <div class="prog-bar"><i id="homeProgBar" style="width:0%"></i></div>
+      </div>
+      <div class="streak-badge">
+        <b id="homeStreak">٠</b>
+        <small>🔥 أيام متتالية</small>
+      </div>
+    </div>
+
+    <div class="quick-grid">
+      <button class="q-tile" id="qQuotesBtn"><span class="qi">❝</span>مختارات</button>
+      <button class="q-tile" id="qQuizBtn"><span class="qi">❓</span>اختبر حفظك</button>
+      <button class="q-tile" id="qBmBtn"><span class="qi">★</span>المحفوظات</button>
+      <button class="q-tile" id="qAboutBtn"><span class="qi">ℹ️</span>عن الكتاب</button>
+    </div>
+
+    <div class="search-wrap">
+      <span class="si">⌕</span>
+      <input id="homeSearch" type="search" placeholder="ابحث في الكتاب أو الحواشي (بدون تشكيل)...">
+    </div>
+    <div id="homeSearchRes" class="search-results"></div>
+
+    <div class="sec-heading">
+      <h2>الأقسام والمواضيع (حسب الفهرس)</h2>
+      <span id="secMetaLabel">٨ أقسام • ٥٤ موضوعاً</span>
+    </div>
+    <div id="sectionsContainer"></div>
+
+    <div class="dev-card">
+      <div class="dev-label">إشراف تقني وبرمجة</div>
+      <div class="dev-name">اعداد وتطوير محمد عبدالرحمن غياث</div>
+      <button class="wa-btn" id="waContactBtn">
+        <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 004.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.08c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.15-.2-1.18-1.57-1.18-3s.75-2.13 1.01-2.42c.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.82 2.02.89 2.17.07.15.12.32.02.52-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.35 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.2-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/></svg>
+        التواصل مع المطور عبر واتساب
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3. READER VIEW ===== -->
+<section id="readerView" class="view">
+  <div id="topBar">
+    <button id="rTocBtn"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span>الأقسام</span></button>
+    <button id="rSearchBtn"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/></svg><span>بحث</span></button>
+    <button id="rMarkBtn"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span>حفظ</span></button>
+    <button id="rTtsBtn"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zM17 8c2 2 2 6 0 8"/></svg><span>استماع</span></button>
+    <button id="rMoreBtn"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="19" cy="12" r="1.2"/></svg><span>المزيد</span></button>
+    <button id="rSetBtn"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8M16 5v4M10 15v4"/></svg><span>الإعدادات</span></button>
+  </div>
+
+  <div id="readerArea"></div>
+
+  <div id="botBar">
+    <button id="rHomeBtn"><svg viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5V21h-6v-6H9v6H3z"/></svg><span>الرئيسية</span></button>
+    <input type="range" id="pageSlider" min="0" max="39" value="0">
+    <button id="pageBadge">ص ٥</button>
+  </div>
+
+  <div id="ttsPill" class="float-pill"></div>
+  <div id="autoPill" class="float-pill pill2"></div>
+</section>
+
+<!-- Shared Overlay & Bottom Sheet -->
+<div id="sheetOverlay"></div>
+<div id="sheet"></div>
+<div id="zoomBadge"></div>
+<div id="toast"></div>
+<div id="dimmer"></div>
+
+<script src="book_data.js"></script>
+<script>
+(function(){
+  'use strict';
+  const BOOK = window.BOOK;
+  const PAGES = BOOK.pages;
+  const SECTIONS = BOOK.sections;
+  const ALL_TOPICS = [];
+  SECTIONS.forEach(s => s.topics.forEach(t => ALL_TOPICS.push({ ...t, secTitle: s.title })));
+
+  const $ = id => document.getElementById(id);
+  const ar = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+  const esc = s => String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  const norm = s => String(s||'').replace(/[\u064B-\u065F\u0670\u0640\u200d]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه');
+  const todayKey = off => {
+    const d = new Date(Date.now() - (off||0) * 864e5);
+    return `${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`;
+  };
+
+  // Persistent State
+  const DEF = {
+    theme: 'theme-emerald',
+    font: 'Amiri',
+    size: 20,
+    lh: 1.95,
+    layout: 'flip', // 'flip' | 'scroll'
+    dim: 0,
+    pageIdx: 0,
+    topicIdx: 0,
+    mode: 'full', // 'full' | 'topic'
+    bookmarks: [], // page indices
+    notes: {},     // { pageIdx: text }
+    read: {},      // { pageIdx: 1 }
+    days: {},      // { 'YYYY-M-D': { pageIdx: 1 } }
+    goal: 5,
+    hlMode: false,
+    highlights: {}, // { 'pIdx-bIdx': 1 }
+    ttsRate: 1.0,
+    ttsPitch: 1.0,
+    ttsVoice: null,
+    autoSpeed: 3
+  };
+  let S = { ...DEF };
+  try { Object.assign(S, JSON.parse(localStorage.getItem('feqh_ebdat_v1') || '{}')); } catch(e){}
+  const save = () => { try { localStorage.setItem('feqh_ebdat_v1', JSON.stringify(S)); } catch(e){} };
+
+  const FONTS = [
+    ['أميري', 'Amiri'],
+    ['شهرزاد', 'Scheherazade'],
+    ['القاهرة', 'Cairo'],
+    ['كلاسيكي', 'Classic'],
+    ['عناوين', 'Display'],
+    ['الرقعة', 'Ruqaa']
+  ];
+  const THEMES = [
+    ['زمردي', 'theme-emerald'],
+    ['كحلي', 'theme-navy'],
+    ['عنبري', 'theme-amber'],
+    ['ورق دافئ', 'theme-sepia'],
+    ['نهاري', 'theme-day']
+  ];
+  const TONES = [['طبيعي', 1], ['رجالي', 0.8], ['أغلظ', 0.65], ['رفيع', 1.2]];
+
+  let toastTimer = null;
+  function toast(msg) {
+    const el = $('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('show'), 1900);
+  }
+
+  function copyText(txt) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).catch(() => fallbackCopy(txt));
+    } else fallbackCopy(txt);
+    toast('✓ تم النسخ');
+  }
+  function fallbackCopy(txt) {
+    const ta = document.createElement('textarea');
+    ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch(e){}
+    ta.remove();
+  }
+  function shareText(txt) {
+    if (window.TTS && typeof TTS.share === 'function') {
+      TTS.share(txt);
+    } else if (navigator.share) {
+      navigator.share({ text: txt }).catch(() => copyText(txt));
+    } else {
+      copyText(txt);
+    }
+  }
+  function openWhatsApp() {
+    const url = 'https://wa.me/' + BOOK.meta.whatsapp;
+    if (window.TTS && typeof TTS.openUrl === 'function') {
+      TTS.openUrl(url);
+    } else {
+      window.open(url, '_blank');
+    }
+  }
+
+  // Apply appearance preferences
+  function applyPrefs() {
+    document.body.classList.remove('theme-emerald','theme-navy','theme-amber','theme-sepia','theme-day');
+    document.body.classList.add(S.theme);
+    const root = document.documentElement.style;
+    root.setProperty('--read-font', `'${S.font}', 'Amiri', serif`);
+    root.setProperty('--read-size', S.size + 'px');
+    root.setProperty('--read-lh', S.lh);
+    $('dimmer').style.opacity = S.dim;
+    const ra = $('readerArea');
+    ra.classList.toggle('flip', S.mode === 'full' && S.layout === 'flip');
+    updateContinueLabels();
+  }
+
+  function updateContinueLabels() {
+    const hasProgress = S.pageIdx > 0 || Object.keys(S.read).length > 0;
+    $('covStartBtn').textContent = hasProgress ? 'متابعة القراءة' : 'ابدأ القراءة';
+    $('homeContinueBtn').textContent = hasProgress ? `▶ متابعة (ص ${ar(PAGES[S.pageIdx].n)})` : '▶ ابدأ القراءة';
+  }
+
+  // Ripple feedback
+  document.addEventListener('pointerdown', e => {
+    const btn = e.target.closest('button');
+    if (!btn) return;
+    const r = btn.getBoundingClientRect();
+    const s = document.createElement('span');
+    s.className = 'rip';
+    s.style.left = (e.clientX - r.left) + 'px';
+    s.style.top = (e.clientY - r.top) + 'px';
+    btn.appendChild(s);
+    setTimeout(() => s.remove(), 500);
+  });
+
+  // View Switching
+  let currentView = 'coverView';
+  const navStack = [];
+  function showView(id, pushHistory) {
+    if (pushHistory && currentView !== id) navStack.push(currentView);
+    document.querySelectorAll('.view').forEach(v => v.classList.toggle('active', v.id === id));
+    currentView = id;
+    if (id !== 'readerView') { stopTTS(); stopAuto(); document.body.classList.remove('zen'); }
+    if (id === 'homeView') renderHomeProgress();
+    syncBackState();
+  }
+
+  // Streak & Progress
+  function getStreak() {
+    let n = 0, i = S.days[todayKey()] ? 0 : 1;
+    while (S.days[todayKey(i)]) { n++; i++; }
+    return n;
+  }
+  function renderHomeProgress() {
+    const readCount = Object.keys(S.read).length;
+    const pct = Math.round(readCount / PAGES.length * 100);
+    $('homeProgPct').textContent = ar(pct) + '٪';
+    $('homeProgBar').style.width = pct + '%';
+    $('homeStreak').textContent = ar(getStreak());
+  }
+  let readMarkTimer = null;
+  function scheduleMarkRead(pi) {
+    clearTimeout(readMarkTimer);
+    readMarkTimer = setTimeout(() => {
+      if (currentView !== 'readerView' || S.mode !== 'full') return;
+      S.read[pi] = 1;
+      const d = todayKey();
+      if (!S.days[d]) S.days[d] = {};
+      S.days[d][pi] = 1;
+      save();
+    }, 2500);
+  }
+
+  // Render Home Stats & Sections strictly matching TOC
+  function renderHome() {
+    const st = BOOK.meta.stats;
+    $('heroStats').innerHTML = [
+      `${ar(st.kitabs)} كتب رئيسية`,
+      `${ar(st.babs)} باباً`,
+      `${ar(st.topics)} موضوعاً`,
+      `${ar(st.items)} مسألة`,
+      `${ar(st.pages)} صفحة`
+    ].map(x => `<span class="stat-pill">${x}</span>`).join('');
+    $('secMetaLabel').textContent = `${ar(st.sections)} أقسام • ${ar(st.topics)} موضوعاً`;
+
+    const c = $('sectionsContainer');
+    c.innerHTML = SECTIONS.map((s, si) => {
+      let inner = '';
+      let lastBab = null;
+      s.topics.forEach(t => {
+        const tIdx = ALL_TOPICS.findIndex(x => x.id === t.id);
+        if (t.babTitle && t.babTitle !== lastBab) {
+          inner += `<div class="bab-label">${esc(t.babTitle)}</div>`;
+          lastBab = t.babTitle;
+        }
+        const liCount = t.blocks.filter(b => b.k === 'li').length;
+        const meta = liCount ? `${ar(liCount)} بنود • ص ${ar(t.bookPage)}` : `ص ${ar(t.bookPage)}`;
+        inner += `<button class="topic-row" data-open-topic="${tIdx}"><span class="tr-title">${esc(t.title)}</span><span class="tr-meta">${meta}</span></button>`;
+      });
+      const sub = s.babs.length
+        ? `${ar(s.babs.length)} أبواب • ${ar(s.topics.length)} مواضيع • يبدأ ص ${ar(s.bookPage)}`
+        : `${ar(s.topics.length)} موضوع • ص ${ar(s.bookPage)}`;
+      return `
+        <div class="sec-card${si === 2 ? ' open' : ''}" data-sec="${s.id}">
+          <button class="sec-head" data-toggle-sec="${s.id}">
+            <div class="sec-head-right">
+              <div class="sec-num">${ar(si + 1)}</div>
+              <div class="sec-titles">
+                <h3>${esc(s.title)}</h3>
+                <p>${sub}</p>
+              </div>
+            </div>
+            <span class="sec-chev">▾</span>
+          </button>
+          <div class="sec-list">${inner}</div>
+        </div>`;
+    }).join('');
+
+    c.querySelectorAll('[data-toggle-sec]').forEach(btn => {
+      btn.onclick = () => btn.closest('.sec-card').classList.toggle('open');
+    });
+    c.querySelectorAll('[data-open-topic]').forEach(btn => {
+      btn.onclick = () => openTopicReader(+btn.dataset.openTopic);
+    });
+    renderHomeProgress();
+  }
+
+  // Search helper across all pages + footnotes
+  function runSearch(rawQuery) {
+    const q = norm(rawQuery.trim());
+    if (q.length < 2) return [];
+    const results = [];
+    PAGES.forEach((pg, pi) => {
+      const texts = [];
+      pg.blocks.forEach(b => {
+        if (b.k === 'table') {
+          texts.push(b.headers.join(' '));
+          b.rows.forEach(r => texts.push(r.join(' ')));
+        } else {
+          texts.push((b.n ? b.n + ' ' : '') + (b.t || ''));
+        }
+      });
+      pg.footnotes.forEach(fn => texts.push('حاشية: ' + fn));
+      const joined = texts.join(' • ');
+      let stripped = '', map = [];
+      for (let i = 0; i < joined.length; i++) {
+        const ch = norm(joined[i]);
+        if (ch) { stripped += ch; map.push(i); }
+      }
+      let pos = stripped.indexOf(q);
+      while (pos >= 0 && results.length < 200) {
+        const a = map[pos];
+        let z = map[pos + q.length - 1] + 1;
+        while (z < joined.length && !norm(joined[z])) z++;
+        const pre = esc(joined.slice(Math.max(0, a - 38), a));
+        const mid = esc(joined.slice(a, z));
+        const post = esc(joined.slice(z, z + 52));
+        results.push({ pi, n: pg.n, sec: pg.secTitle, html: `…${pre}<mark>${mid}</mark>${post}…` });
+        pos = stripped.indexOf(q, pos + q.length);
+      }
+    });
+    return results;
+  }
+
+  $('homeSearch').addEventListener('input', e => {
+    const val = e.target.value;
+    const box = $('homeSearchRes');
+    if (norm(val.trim()).length < 2) { box.classList.remove('show'); box.innerHTML = ''; return; }
+    const hits = runSearch(val);
+    box.classList.add('show');
+    if (!hits.length) {
+      box.innerHTML = `<div class="s-box" style="text-align:center;color:var(--muted)">لا توجد نتائج مطابقة</div>`;
+      return;
+    }
+    const slice = hits.slice(0, 25);
+    box.innerHTML = `<div class="s-box"><h4>النتائج: ${ar(hits.length)}</h4>` +
+      slice.map(h => `<button class="s-item" data-jump-pg="${h.pi}"><span style="flex:1;line-height:1.6">${h.html}</span><small>ص ${ar(h.n)}</small></button>`).join('') +
+      `</div>`;
+    box.querySelectorAll('[data-jump-pg]').forEach(b => b.onclick = () => openFullReader(+b.dataset.jumpPg));
+  });
+
+  // Block Renderer
+  function renderBlockHtml(b, keyPrefix, fnBase) {
+    const hlCls = S.highlights[keyPrefix] ? ' hl' : '';
+    let fnHtml = '';
+    if (b.fn_nums && b.fn_nums.length) {
+      fnHtml = b.fn_nums.map(num => `<sup class="fn-ref" data-fn-jump="${fnBase}-${num}">(${ar(num)})</sup>`).join('');
+    }
+    if (b.k === 'h') return `<h2 class="blk-h${hlCls}" data-hk="${keyPrefix}">${esc(b.t)}${fnHtml}</h2>`;
+    if (b.k === 'b') return `<div class="blk-b${hlCls}" data-hk="${keyPrefix}">${esc(b.t)}${fnHtml}</div>`;
+    if (b.k === 's') return `<h3 class="blk-s${hlCls}" data-hk="${keyPrefix}">${esc(b.t)}${fnHtml}</h3>`;
+    if (b.k === 'sub') return `<div class="blk-sub${hlCls}" data-hk="${keyPrefix}">${esc(b.t)}${fnHtml}</div>`;
+    if (b.k === 'c') return `<p class="blk-c${hlCls}" data-hk="${keyPrefix}">${esc(b.t)}${fnHtml}</p>`;
+    if (b.k === 'note') return `<div class="blk-note${hlCls}" data-hk="${keyPrefix}">${esc(b.t)}${fnHtml}</div>`;
+    if (b.k === 'li') return `<div class="blk-li${hlCls}" data-hk="${keyPrefix}"><span class="li-n">${esc(b.n)}</span><span class="li-t">${esc(b.t)}${fnHtml}</span></div>`;
+    if (b.k === 'table') {
+      const ths = b.headers.map(h => `<th>${esc(h)}</th>`).join('');
+      const trs = b.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('');
+      return `<table class="blk-table"><thead><tr>${ths}</tr></thead><tbody>${trs}</tbody></table>`;
+    }
+    return `<p class="blk-p${hlCls}" data-hk="${keyPrefix}">${esc(b.t)}${fnHtml}</p>`;
+  }
+
+  function renderFullPageHtml(pg, pi) {
+    const body = pg.blocks.map((b, bi) => renderBlockHtml(b, `p${pi}-${bi}`, `p${pi}`)).join('');
+    const foot = pg.footnotes.length
+      ? `<footer class="pg-foot">${pg.footnotes.map((ft, idx) => `<div class="fn-item" id="fn-p${pi}-${idx+1}"><b data-fn-back="p${pi}-${idx+1}">(${ar(idx+1)})</b> ${esc(ft)}</div>`).join('')}</footer>`
+      : `<div class="pg-orn">── ✦ ──</div>`;
+    return `<article class="pg" data-pi="${pi}">
+      <header class="pg-hdr"><span class="pg-sec">${esc(pg.running || pg.secTitle)}</span><i></i><span class="pg-num">ص ${ar(pg.n)}</span></header>
+      ${body}
+      ${foot}
+    </article>`;
+  }
+
+  // Open Readers
+  let scrollLock = false, scrollTimer = null;
+  function openFullReader(pageIdx) {
+    stopTTS(); stopAuto();
+    S.mode = 'full';
+    if (typeof pageIdx === 'number') S.pageIdx = Math.max(0, Math.min(PAGES.length - 1, pageIdx));
+    save();
+    const ra = $('readerArea');
+    ra.innerHTML = PAGES.map((pg, pi) => renderFullPageHtml(pg, pi)).join('');
+    $('pageSlider').max = PAGES.length - 1;
+    $('pageSlider').style.display = '';
+    applyPrefs();
+    showView('readerView', true);
+    requestAnimationFrame(() => jumpToPage(S.pageIdx, true));
+  }
+
+  function openTopicReader(topicIdx) {
+    stopTTS(); stopAuto();
+    S.mode = 'topic';
+    S.topicIdx = Math.max(0, Math.min(ALL_TOPICS.length - 1, topicIdx));
+    const t = ALL_TOPICS[S.topicIdx];
+    S.pageIdx = t.pageIdx;
+    save();
+    const ra = $('readerArea');
+    ra.classList.remove('flip');
+    const babHtml = t.babTitle ? `<div class="blk-b">${esc(t.babTitle)}</div>` : '';
+    const blocksHtml = t.blocks.map((b, bi) => renderBlockHtml(b, `t${S.topicIdx}-${bi}`, `t${S.topicIdx}`)).join('');
+    const fnsHtml = t.footnotes && t.footnotes.length
+      ? `<footer class="pg-foot">${t.footnotes.map((fn, i) => `<div class="fn-item"><b>(${ar(i+1)})</b> ${esc(fn)}</div>`).join('')}</footer>`
+      : '';
+    const navHtml = `<div class="topic-nav">
+      <button id="tPrevBtn" ${S.topicIdx === 0 ? 'disabled' : ''}>→ الموضوع السابق</button>
+      <button id="tFullBtn">📖 الكتاب كاملاً</button>
+      <button id="tNextBtn" ${S.topicIdx === ALL_TOPICS.length - 1 ? 'disabled' : ''}>الموضوع التالي ←</button>
+    </div>`;
+    ra.innerHTML = `<article class="pg" data-pi="${t.pageIdx}">
+      <header class="pg-hdr"><span class="pg-sec">${esc(t.secTitle)}</span><i></i><span class="pg-num">ص ${ar(t.bookPage)}</span></header>
+      ${babHtml}
+      <h2 class="blk-h">${esc(t.title)}</h2>
+      ${blocksHtml}
+      ${fnsHtml}
+      ${navHtml}
+    </article>`;
+    $('pageSlider').style.display = 'none';
+    $('pageBadge').innerHTML = `${ar(S.topicIdx + 1)}/${ar(ALL_TOPICS.length)}`;
+    updateBookmarkButton();
+    applyPrefs();
+    showView('readerView', true);
+    ra.scrollTop = 0;
+
+    if ($('tPrevBtn')) $('tPrevBtn').onclick = () => openTopicReader(S.topicIdx - 1);
+    if ($('tNextBtn')) $('tNextBtn').onclick = () => openTopicReader(S.topicIdx + 1);
+    if ($('tFullBtn')) $('tFullBtn').onclick = () => openFullReader(t.pageIdx);
+  }
+
+  function jumpToPage(pi, instant) {
+    S.pageIdx = Math.max(0, Math.min(PAGES.length - 1, pi));
+    const el = $('readerArea').children[S.pageIdx];
+    if (el) {
+      scrollLock = true;
+      el.scrollIntoView({ behavior: instant ? 'instant' : 'smooth', block: 'start', inline: 'start' });
+      setTimeout(() => { scrollLock = false; }, 160);
+    }
+    updateReaderChrome();
+  }
+
+  function updateReaderChrome() {
+    if (S.mode !== 'full') return;
+    const pg = PAGES[S.pageIdx];
+    const pct = Math.round((S.pageIdx + 1) / PAGES.length * 100);
+    $('pageBadge').innerHTML = `ص ${ar(pg.n)}<br><small>${ar(pct)}٪</small>`;
+    $('pageSlider').value = S.pageIdx;
+    updateBookmarkButton();
+    save();
+    scheduleMarkRead(S.pageIdx);
+  }
+
+  function updateBookmarkButton() {
+    const saved = S.bookmarks.includes(S.pageIdx);
+    const btn = $('rMarkBtn');
+    btn.classList.toggle('on', saved);
+    btn.querySelector('span').textContent = saved ? 'محفوظة' : 'حفظ';
+  }
+
+  function detectVisiblePage() {
+    const ra = $('readerArea');
+    const children = ra.children;
+    if (!children.length) return 0;
+    if (S.layout === 'flip' && S.mode === 'full') {
+      const w = children[0].offsetWidth || 1;
+      return Math.max(0, Math.min(PAGES.length - 1, Math.round(Math.abs(ra.scrollLeft) / w)));
+    }
+    const top = ra.getBoundingClientRect().top + 110;
+    let a = 0, b = children.length - 1;
+    while (a < b) {
+      const m = (a + b) >> 1;
+      if (children[m].getBoundingClientRect().bottom < top) a = m + 1;
+      else b = m;
+    }
+    return a;
+  }
+
+  // 3D Page-turn Animation + Scroll sync
+  let turnBusy = false, turnedEls = [];
+  function apply3DTurn() {
+    turnBusy = false;
+    const ra = $('readerArea');
+    if (!(S.mode === 'full' && S.layout === 'flip')) {
+      turnedEls.forEach(e => { e.style.transform = ''; e.style.opacity = ''; });
+      turnedEls = [];
+      return;
+    }
+    const children = ra.children;
+    if (!children.length) return;
+    const w = children[0].offsetWidth || 1;
+    const x = ra.scrollLeft;
+    const c = Math.round(Math.abs(x) / w);
+    const now = [];
+    for (let i = c - 1; i <= c + 1; i++) {
+      const el = children[i];
+      if (!el) continue;
+      // In RTL horizontal snap scroll, scrollLeft goes 0 -> -(N-1)*w
+      const d = Math.max(-1, Math.min(1, (-i * w - x) / w));
+      const absD = Math.abs(d);
+      if (absD < 0.01) { el.style.transform = ''; el.style.opacity = ''; continue; }
+      el.style.transform = `perspective(1200px) scale(${(1 - absD * 0.045).toFixed(3)}) rotateY(${(d * 14).toFixed(1)}deg)`;
+      el.style.opacity = (1 - absD * 0.30).toFixed(3);
+      now.push(el);
+    }
+    turnedEls.forEach(e => { if (!now.includes(e)) { e.style.transform = ''; e.style.opacity = ''; } });
+    turnedEls = now;
+  }
+
+  $('readerArea').addEventListener('scroll', () => {
+    if (!turnBusy) { turnBusy = true; requestAnimationFrame(apply3DTurn); }
+    if (scrollLock || S.mode !== 'full') return;
+    clearTimeout(scrollTimer);
+    scrollTimer = setTimeout(() => {
+      const np = detectVisiblePage();
+      if (np !== S.pageIdx) {
+        S.pageIdx = np;
+        updateReaderChrome();
+        if (ttsActive && !autoActive && np !== ttsPageIdx) {
+          ttsPageIdx = np;
+          ttsGen++;
+          stopNativeTTS();
+          ttsParts = buildSentences(np);
+          ttsPartIdx = 0;
+          speakNext();
+        }
+      }
+    }, 110);
+  }, { passive: true });
+
+  // Reader Clicks: Footnotes, Highlight Mode, Zen Mode
+  $('readerArea').addEventListener('click', e => {
+    if (e.target.closest('button, a')) return;
+    const fnJ = e.target.closest('[data-fn-jump]');
+    if (fnJ) {
+      const target = $('fn-' + fnJ.dataset.fnJump);
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        target.classList.add('hit');
+        setTimeout(() => target.classList.remove('hit'), 1600);
+      }
+      return;
+    }
+    const fnB = e.target.closest('[data-fn-back]');
+    if (fnB) {
+      const ref = document.querySelector(`[data-fn-jump="${fnB.dataset.fnBack}"]`);
+      if (ref) {
+        ref.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        ref.classList.add('hit');
+        setTimeout(() => ref.classList.remove('hit'), 1600);
+      }
+      return;
+    }
+    const hkEl = e.target.closest('[data-hk]');
+    if (S.hlMode && hkEl) {
+      const k = hkEl.dataset.hk;
+      if (S.highlights[k]) delete S.highlights[k]; else S.highlights[k] = 1;
+      hkEl.classList.toggle('hl');
+      save();
+      return;
+    }
+    document.body.classList.toggle('zen');
+  });
+
+  // Long press on paragraph -> copy/share single paragraph
+  $('readerArea').addEventListener('contextmenu', e => {
+    const el = e.target.closest('[data-hk]');
+    if (!el) return;
+    e.preventDefault();
+    const clone = el.cloneNode(true);
+    clone.querySelectorAll('sup').forEach(s => s.remove());
+    const pg = PAGES[S.pageIdx];
+    const txt = `${clone.textContent.trim()}\n— ${BOOK.meta.title} (ص ${ar(pg.n)})`;
+    openSheet('خيارات الفقرة', `
+      <button class="s-item" id="ctxCopy"><span>📋 نسخ هذه الفقرة</span></button>
+      <button class="s-item" id="ctxShare"><span>📤 مشاركة هذه الفقرة</span></button>
+      <button class="s-item" id="ctxHl"><span>🖍 ${S.highlights[el.dataset.hk] ? 'إزالة التظليل' : 'تظليل هذه الفقرة'}</span></button>
+    `);
+    $('ctxCopy').onclick = () => { copyText(txt); closeSheet(); };
+    $('ctxShare').onclick = () => { closeSheet(); shareText(txt); };
+    $('ctxHl').onclick = () => {
+      const k = el.dataset.hk;
+      if (S.highlights[k]) delete S.highlights[k]; else S.highlights[k] = 1;
+      el.classList.toggle('hl'); save(); closeSheet();
+    };
+  });
+
+  // Pinch-to-Zoom font size
+  (function(){
+    const ra = $('readerArea'), zb = $('zoomBadge');
+    let z = null, hideT = null;
+    const dist = t => Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY);
+    ra.addEventListener('touchstart', e => {
+      if (e.touches.length !== 2) return;
+      z = { d: dist(e.touches) || 1, s: S.size };
+    }, { passive: true });
+    ra.addEventListener('touchmove', e => {
+      if (!z || e.touches.length < 2) return;
+      e.preventDefault();
+      const ns = Math.max(13, Math.min(34, Math.round(z.s * dist(e.touches) / z.d)));
+      if (ns !== S.size) {
+        S.size = ns;
+        document.documentElement.style.setProperty('--read-size', ns + 'px');
+      }
+      zb.textContent = 'حجم الخط: ' + ar(ns);
+      zb.style.display = 'block';
+      clearTimeout(hideT);
+      hideT = setTimeout(() => zb.style.display = 'none', 850);
+    }, { passive: false });
+    const end = e => { if (z && e.touches.length < 2) { z = null; save(); } };
+    ra.addEventListener('touchend', end);
+    ra.addEventListener('touchcancel', end);
+  })();
+
+  // ====== SHEET SYSTEM ======
+  function openSheet(title, html) {
+    $('sheet').innerHTML = `<div class="sheet-handle"></div><div class="sheet-hdr"><h3>${esc(title)}</h3><button class="sheet-close" id="shCloseBtn">✕ إغلاق</button></div>${html}`;
+    $('sheetOverlay').classList.add('show');
+    $('sheet').classList.add('show');
+    $('sheet').scrollTop = 0;
+    $('shCloseBtn').onclick = closeSheet;
+    syncBackState();
+  }
+  function closeSheet() {
+    $('sheetOverlay').classList.remove('show');
+    $('sheet').classList.remove('show');
+    syncBackState();
+  }
+  $('sheetOverlay').onclick = closeSheet;
+
+  // ====== SECTIONS SHEET (includes "قراءة الكتاب كاملاً" button as explicitly requested!) ======
+  function openSectionsSheet() {
+    let html = `<button class="s-item highlight-btn" id="shFullBookBtn">📖 قراءة الكتاب كاملاً (صفحة بصفحة)</button>`;
+    SECTIONS.forEach(s => {
+      html += `<div class="s-box"><h4>${esc(s.title)} <small style="color:var(--muted)">(ص ${ar(s.bookPage)})</small></h4>`;
+      let lastBab = null;
+      s.topics.forEach(t => {
+        const ti = ALL_TOPICS.findIndex(x => x.id === t.id);
+        if (t.babTitle && t.babTitle !== lastBab) {
+          html += `<div class="bab-label" style="margin-top:6px">${esc(t.babTitle)}</div>`;
+          lastBab = t.babTitle;
+        }
+        html += `<button class="topic-row" data-st="${ti}"><span class="tr-title">${esc(t.title)}</span><span class="tr-meta">ص ${ar(t.bookPage)}</span></button>`;
+      });
+      html += `</div>`;
+    });
+    openSheet('الأقسام والفهرس', html);
+    $('shFullBookBtn').onclick = () => { closeSheet(); openFullReader(S.pageIdx); };
+    $('sheet').querySelectorAll('[data-st]').forEach(b => {
+      b.onclick = () => { closeSheet(); openTopicReader(+b.dataset.st); };
+    });
+  }
+
+  // ====== SEARCH SHEET ======
+  function openSearchSheet() {
+    openSheet('البحث في الكتاب', `
+      <input class="s-input" id="shSearchIn" type="search" placeholder="اكتب كلمة أو عبارة (بدون تشكيل)...">
+      <div id="shSearchRes" style="margin-top:10px"></div>
+    `);
+    const inp = $('shSearchIn');
+    inp.oninput = () => {
+      const hits = runSearch(inp.value);
+      const box = $('shSearchRes');
+      if (norm(inp.value.trim()).length < 2) { box.innerHTML = ''; return; }
+      if (!hits.length) { box.innerHTML = `<p style="text-align:center;color:var(--muted);padding:16px">لا توجد نتائج</p>`; return; }
+      let shown = 0;
+      const renderMore = () => {
+        const old = $('mrBtn'); if (old) old.remove();
+        const chunk = hits.slice(shown, shown + 30);
+        shown += chunk.length;
+        box.insertAdjacentHTML('beforeend',
+          chunk.map(h => `<button class="s-item" data-sp="${h.pi}"><span style="flex:1;line-height:1.6">${h.html}</span><small>ص ${ar(h.n)}</small></button>`).join('') +
+          (shown < hits.length ? `<button class="s-item" id="mrBtn" style="justify-content:center;color:var(--ac);font-weight:700">عرض المزيد (${ar(hits.length - shown)})</button>` : '')
+        );
+        box.querySelectorAll('[data-sp]').forEach(b => b.onclick = () => { closeSheet(); openFullReader(+b.dataset.sp); });
+        if ($('mrBtn')) $('mrBtn').onclick = renderMore;
+      };
+      box.innerHTML = `<p style="font-size:12.5px;color:var(--ac);margin-bottom:8px;font-weight:700">النتائج: ${ar(hits.length)}</p>`;
+      renderMore();
+    };
+    setTimeout(() => inp.focus(), 120);
+  }
+
+  // ====== QUOTES SHEET (verbatim from book!) ======
+  function openQuotesSheet() {
+    const html = BOOK.quotes.map((q, i) => `
+      <div class="quote-card">
+        <div class="qt">«${esc(q.text)}»</div>
+        <div class="qs">${esc(q.source)} — ص ${ar(q.bookPage)}</div>
+        <div class="qa">
+          <button data-qc="${i}">📋 نسخ</button>
+          <button data-qs="${i}">📤 مشاركة</button>
+          <button data-qg="${q.pageIdx}">📖 اذهب للصفحة</button>
+        </div>
+      </div>`).join('');
+    openSheet('مختارات وفوائد من الكتاب', html);
+    $('sheet').querySelectorAll('[data-qc]').forEach(b => {
+      b.onclick = () => {
+        const q = BOOK.quotes[+b.dataset.qc];
+        copyText(`«${q.text}»\n— ${q.source} (${BOOK.meta.shortTitle}، ص ${ar(q.bookPage)})`);
+      };
+    });
+    $('sheet').querySelectorAll('[data-qs]').forEach(b => {
+      b.onclick = () => {
+        const q = BOOK.quotes[+b.dataset.qs];
+        shareText(`«${q.text}»\n— ${q.source} (${BOOK.meta.shortTitle}، ص ${ar(q.bookPage)})`);
+      };
+    });
+    $('sheet').querySelectorAll('[data-qg]').forEach(b => {
+      b.onclick = () => { closeSheet(); openFullReader(+b.dataset.qg); };
+    });
+  }
+
+  // ====== INTERACTIVE QUIZ SHEET ======
+  function openQuizSheet(fixedIdx) {
+    const list = BOOK.quiz;
+    const idx = typeof fixedIdx === 'number' ? fixedIdx : Math.floor(Math.random() * list.length);
+    const item = list[idx];
+    const hint = item.count ? `المطلوب: ${ar(item.count)} بنود` : 'مسألة فقهية';
+    const ansHtml = item.answer.map(a => `<p>${esc(a)}</p>`).join('') +
+      (item.ref ? `<p style="font-size:13px;color:var(--ac);margin-top:8px">المصدر: ${esc(item.ref)}</p>` : '');
+    openSheet('اختبر حفظك من الكتاب', `
+      <div class="s-box">
+        <div class="quiz-meta">${esc(item.secTitle)}${item.babTitle ? ' • ' + esc(item.babTitle) : ''} • ص ${ar(item.bookPage)}</div>
+        <div class="quiz-q">${esc(item.q)}</div>
+        <div class="quiz-meta" style="color:var(--ac2);font-weight:700">${hint}</div>
+        <div id="qzAnsBox" class="quiz-ans" style="display:none">${ansHtml}</div>
+        <button class="s-item highlight-btn" id="qzRevealBtn">إظهار الإجابة</button>
+      </div>
+      <div style="display:flex;gap:8px">
+        <button class="s-item" id="qzGotoBtn" style="flex:1;justify-content:center;font-weight:700">📖 فتح الموضوع</button>
+        <button class="s-item" id="qzNextBtn" style="flex:1;justify-content:center;font-weight:700;color:var(--ac)">🎲 سؤال آخر</button>
+      </div>
+    `);
+    $('qzRevealBtn').onclick = () => {
+      $('qzAnsBox').style.display = 'block';
+      $('qzRevealBtn').style.display = 'none';
+    };
+    $('qzGotoBtn').onclick = () => {
+      const ti = ALL_TOPICS.findIndex(x => x.id === item.topicId);
+      closeSheet();
+      if (ti >= 0) openTopicReader(ti); else openFullReader(item.pageIdx);
+    };
+    $('qzNextBtn').onclick = () => openQuizSheet();
+  }
+
+  // ====== BOOKMARKS & NOTES SHEET ======
+  function openBookmarksSheet() {
+    const notesKeys = Object.keys(S.notes).filter(k => S.notes[k] && S.notes[k].trim());
+    let html = `<h4>★ العلامات المرجعية (${ar(S.bookmarks.length)})</h4>`;
+    if (S.bookmarks.length) {
+      html += S.bookmarks.map(pi => {
+        const pg = PAGES[pi];
+        return `<button class="s-item" data-bm="${pi}"><span>${esc(pg.secTitle)}</span><small>ص ${ar(pg.n)}</small></button>`;
+      }).join('');
+    } else {
+      html += `<p style="color:var(--muted);font-size:13px;padding:8px 4px">لا توجد علامات محفوظة بعد.</p>`;
+    }
+    html += `<h4 style="margin-top:14px">✎ الملاحظات الشخصية (${ar(notesKeys.length)})</h4>`;
+    if (notesKeys.length) {
+      html += notesKeys.map(k => {
+        const pi = +k, pg = PAGES[pi];
+        return `<button class="s-item" data-bm="${pi}"><span style="flex:1">${esc(S.notes[k].slice(0,80))}</span><small>ص ${ar(pg.n)}</small></button>`;
+      }).join('');
+    } else {
+      html += `<p style="color:var(--muted);font-size:13px;padding:8px 4px">لا توجد ملاحظات بعد.</p>`;
+    }
+    openSheet('المحفوظات والملاحظات', html);
+    $('sheet').querySelectorAll('[data-bm]').forEach(b => {
+      b.onclick = () => { closeSheet(); openFullReader(+b.dataset.bm); };
+    });
+  }
+
+  // ====== ABOUT & DEVELOPER SHEET ======
+  function openAboutSheet() {
+    const m = BOOK.meta;
+    openSheet('عن الكتاب والمطور', `
+      <div class="s-box" style="text-align:center">
+        <h4 style="font-family:'Amiri',serif;font-size:21px;margin-bottom:6px">${esc(m.title)}</h4>
+        <p style="font-size:13.5px;color:var(--fg);margin-bottom:6px">${esc(m.authorCredit)}</p>
+        <p style="font-size:13px;color:var(--muted);margin-bottom:6px">تقديم: ${esc(m.forewordBy)} (${esc(m.forewordDate)})</p>
+        <p style="font-size:12.5px;color:var(--muted)">${esc(m.edition)} — ${esc(m.rights)}</p>
+      </div>
+      <div class="s-box">
+        <h4>المصادر المعتمدة في الكتاب</h4>
+        ${m.sources.map((s,i) => `<p style="font-size:13px;line-height:1.8">${ar(i+1)}- ${esc(s)}</p>`).join('')}
+      </div>
+      <div class="s-box" style="text-align:center">
+        <h4>تطوير التطبيق</h4>
+        <p style="font-size:15.5px;font-weight:700;color:var(--ac);margin-bottom:10px">${esc(m.developer)}</p>
+        <button class="wa-btn" id="shWaBtn">التواصل عبر واتساب (${esc(m.whatsapp)})</button>
+      </div>
+      <button class="s-item" id="shShareAppBtn" style="justify-content:center;font-weight:700">📲 مشاركة التعريف بالكتاب والتطبيق</button>
+    `);
+    $('shWaBtn').onclick = openWhatsApp;
+    $('shShareAppBtn').onclick = () => shareText(`كتاب «${m.title}»\n${m.authorCredit}\nتقديم: ${m.forewordBy}\n\n${m.developer}`);
+  }
+
+  // ====== MORE MENU SHEET ======
+  function openMoreSheet() {
+    const pg = PAGES[S.pageIdx];
+    const readCount = Object.keys(S.read).length;
+    openSheet('المزيد من الأدوات', `
+      <div class="s-box">
+        <h4>الانتقال السريع إلى صفحة (٥ – ٤٤)</h4>
+        <div style="display:flex;gap:8px;align-items:center">
+          <input class="s-input" id="jumpPgIn" type="number" min="5" max="44" placeholder="مثال: ١٤" style="margin:0;flex:1">
+          <button class="s-item highlight-btn" id="jumpPgGo" style="width:auto;padding:10px 20px;margin:0">انتقال</button>
+        </div>
+      </div>
+      <div class="s-box">
+        <h4>ملاحظتي على هذه الصفحة (ص ${ar(pg.n)})</h4>
+        <textarea class="s-textarea" id="pgNoteIn" rows="3" placeholder="اكتب فائدة أو ملاحظة خاصة بك..."></textarea>
+      </div>
+      <button class="s-item" id="mAutoBtn"><span>▶ التمرير التلقائي (سرعة قابلة للضبط)</span></button>
+      <button class="s-item" id="mQuotesBtn"><span>❝ مختارات وفوائد من الكتاب</span></button>
+      <button class="s-item" id="mQuizBtn"><span>❓ اختبر حفظك (سؤال من الكتاب)</span></button>
+      <button class="s-item" id="mBmBtn"><span>★ العلامات والملاحظات (${ar(S.bookmarks.length)})</span></button>
+      <button class="s-item" id="mCopyPgBtn"><span>📋 نسخ نص الصفحة الحالية</span></button>
+      <button class="s-item" id="mSharePgBtn"><span>📤 مشاركة نص الصفحة الحالية</span></button>
+      <button class="s-item" id="mAboutBtn"><span>ℹ️ عن الكتاب والمطور وواتساب</span></button>
+      <div class="s-box" style="font-size:12.5px;color:var(--muted);text-align:center">
+        📊 قرأت ${ar(readCount)} من ${ar(PAGES.length)} صفحة • 🔥 ${ar(getStreak())} أيام متتالية
+      </div>
+    `);
+    $('pgNoteIn').value = S.notes[S.pageIdx] || '';
+    $('pgNoteIn').oninput = () => { S.notes[S.pageIdx] = $('pgNoteIn').value; save(); };
+    $('jumpPgGo').onclick = () => {
+      const v = parseInt($('jumpPgIn').value, 10);
+      if (isNaN(v)) return;
+      const pi = PAGES.findIndex(p => p.n >= v);
+      closeSheet();
+      openFullReader(pi < 0 ? PAGES.length - 1 : pi);
+    };
+    $('mAutoBtn').onclick = () => { closeSheet(); startAuto(); };
+    $('mQuotesBtn').onclick = openQuotesSheet;
+    $('mQuizBtn').onclick = () => openQuizSheet();
+    $('mBmBtn').onclick = openBookmarksSheet;
+    $('mCopyPgBtn').onclick = () => { copyText(getCurrentPagePlainText()); closeSheet(); };
+    $('mSharePgBtn').onclick = () => { closeSheet(); shareText(getCurrentPagePlainText()); };
+    $('mAboutBtn').onclick = openAboutSheet;
+  }
+
+  function getCurrentPagePlainText() {
+    const pg = PAGES[S.pageIdx];
+    const lines = [pg.running || pg.secTitle, ''];
+    pg.blocks.forEach(b => {
+      if (b.k === 'table') {
+        lines.push(b.headers.join(' | '));
+        b.rows.forEach(r => lines.push(r.join(' | ')));
+      } else {
+        lines.push((b.n ? b.n + ' ' : '') + b.t);
+      }
+    });
+    if (pg.footnotes.length) {
+      lines.push('', '--- الحواشي ---');
+      pg.footnotes.forEach((f, i) => lines.push(`(${ar(i+1)}) ${f}`));
+    }
+    lines.push('', `— ${BOOK.meta.title} (ص ${ar(pg.n)})`);
+    return lines.join('\n');
+  }
+
+  // ====== SETTINGS SHEET (Fonts, Themes, Layout, Voice, Reading Journey) ======
+  function openSettingsSheet() {
+    const vCount = (window.TTS && TTS.voices) ? TTS.voices() : 0;
+    let voicesHtml = '';
+    if (vCount > 0) {
+      voicesHtml = `<div class="seg">` + Array.from({ length: vCount }, (_, i) => {
+        const online = TTS.online && TTS.online(i);
+        return `<button data-voice="${i}" class="${S.ttsVoice === i ? 'on' : ''}">صوت ${ar(i+1)}${online ? ' · نت' : ''}</button>`;
+      }).join('') + `</div>`;
+    } else {
+      voicesHtml = `<p style="font-size:12.5px;color:var(--muted)">تظهر أصوات الهاتف العربية تلقائياً داخل التطبيق.</p>`;
+    }
+    const td = Object.keys(S.days[todayKey()] || {}).length;
+    const readCount = Object.keys(S.read).length;
+
+    openSheet('الإعدادات والمظهر', `
+      <div class="s-box">
+        <h4>المظهر (٥ ألوان مريحة)</h4>
+        <div class="seg">${THEMES.map(t => `<button data-th="${t[1]}" class="${S.theme === t[1] ? 'on' : ''}">${t[0]}</button>`).join('')}</div>
+      </div>
+      <div class="s-box">
+        <h4>الخط (٦ خطوط عربية مدمجة)</h4>
+        <div class="seg">${FONTS.map(f => `<button data-fn="${f[1]}" style="font-family:'${f[1]}',serif" class="${S.font === f[1] ? 'on' : ''}">${f[0]}</button>`).join('')}</div>
+      </div>
+      <div class="s-box">
+        <h4>نمط عرض الكتاب الكامل</h4>
+        <div class="seg">
+          <button data-lay="flip" class="${S.layout === 'flip' ? 'on' : ''}">تقليب صفحات 3D</button>
+          <button data-lay="scroll" class="${S.layout === 'scroll' ? 'on' : ''}">تمرير مستمر</button>
+        </div>
+      </div>
+      <div class="s-box">
+        <h4>حجم الخط: <span id="stSizeVal">${ar(S.size)}</span> • تباعد الأسطر</h4>
+        <input class="s-range" type="range" id="stSizeRange" min="13" max="34" step="1" value="${S.size}">
+        <div class="seg" style="margin-top:8px">
+          <button data-lh="1.65" class="${S.lh == 1.65 ? 'on' : ''}">متقارب</button>
+          <button data-lh="1.95" class="${S.lh == 1.95 ? 'on' : ''}">متوسط</button>
+          <button data-lh="2.3" class="${S.lh == 2.3 ? 'on' : ''}">واسع</button>
+        </div>
+      </div>
+      <div class="s-box">
+        <h4>تخفيف الإضاءة الليلية + التظليل</h4>
+        <input class="s-range" type="range" id="stDimRange" min="0" max="0.6" step="0.05" value="${S.dim}">
+        <div class="seg" style="margin-top:8px">
+          <button id="stHlBtn" class="${S.hlMode ? 'on' : ''}">🖍 تظليل بلمس الفقرة: ${S.hlMode ? 'مفعّل' : 'متوقف'}</button>
+        </div>
+      </div>
+      <div class="s-box">
+        <h4>أصوات القراءة (TTS محلي)</h4>
+        ${voicesHtml}
+        <div class="seg" style="margin-top:8px">${TONES.map(t => `<button data-tone="${t[1]}" class="${S.ttsPitch == t[1] ? 'on' : ''}">${t[0]}</button>`).join('')}</div>
+        <div class="seg" style="margin-top:8px">
+          <button id="stTestVoice">▶ تجربة الصوت</button>
+          <button id="stMoreVoices">⬇ تنزيل أصوات عربية</button>
+        </div>
+      </div>
+      <div class="s-box">
+        <h4>رحلتك مع الكتاب</h4>
+        <p style="font-size:13px;margin-bottom:6px">🔥 أيام متتالية: <b>${ar(getStreak())}</b> • ورد اليوم: <b>${ar(td)} من ${ar(S.goal)}</b>${td >= S.goal ? ' ✅' : ''}</p>
+        <div class="prog-bar" style="margin-bottom:8px"><i style="width:${Math.min(100, td / S.goal * 100)}%"></i></div>
+        <div class="seg">${[3,5,10,20].map(g => `<button data-goal="${g}" class="${S.goal === g ? 'on' : ''}">${ar(g)} صفحات</button>`).join('')}</div>
+        <p style="font-size:12px;color:var(--muted);margin-top:8px">إجمالي الكتاب: ${ar(Math.round(readCount / PAGES.length * 100))}٪ (${ar(readCount)}/${ar(PAGES.length)} صفحة)</p>
+      </div>
+    `);
+
+    const keepOpen = fn => { const y = $('sheet').scrollTop; fn(); openSettingsSheet(); $('sheet').scrollTop = y; };
+    $('sheet').querySelectorAll('[data-th]').forEach(b => b.onclick = () => keepOpen(() => { S.theme = b.dataset.th; applyPrefs(); save(); }));
+    $('sheet').querySelectorAll('[data-fn]').forEach(b => b.onclick = () => keepOpen(() => { S.font = b.dataset.fn; applyPrefs(); save(); }));
+    $('sheet').querySelectorAll('[data-lay]').forEach(b => b.onclick = () => keepOpen(() => {
+      S.layout = b.dataset.lay; applyPrefs(); save();
+      if (S.mode === 'full') requestAnimationFrame(() => jumpToPage(S.pageIdx, true));
+    }));
+    $('sheet').querySelectorAll('[data-lh]').forEach(b => b.onclick = () => keepOpen(() => { S.lh = +b.dataset.lh; applyPrefs(); save(); }));
+    $('stSizeRange').oninput = e => { S.size = +e.target.value; $('stSizeVal').textContent = ar(S.size); applyPrefs(); save(); };
+    $('stDimRange').oninput = e => { S.dim = +e.target.value; applyPrefs(); save(); };
+    $('stHlBtn').onclick = () => keepOpen(() => { S.hlMode = !S.hlMode; save(); toast(S.hlMode ? 'المس أي فقرة لتظليلها' : 'تم إيقاف وضع التظليل'); });
+    $('sheet').querySelectorAll('[data-goal]').forEach(b => b.onclick = () => keepOpen(() => { S.goal = +b.dataset.goal; save(); }));
+    $('sheet').querySelectorAll('[data-voice]').forEach(b => b.onclick = () => keepOpen(() => {
+      S.ttsVoice = +b.dataset.voice; save();
+      if (window.TTS) { TTS.voice(S.ttsVoice); TTS.pitch(S.ttsPitch); TTS.speak('بسم الله الرحمن الرحيم، هذا نموذج للقراءة الصوتية', S.ttsRate, 'preview'); }
+    }));
+    $('sheet').querySelectorAll('[data-tone]').forEach(b => b.onclick = () => keepOpen(() => {
+      S.ttsPitch = +b.dataset.tone; save();
+      if (window.TTS) { TTS.pitch(S.ttsPitch); TTS.speak('بسم الله الرحمن الرحيم', S.ttsRate, 'preview'); }
+    }));
+    $('stTestVoice').onclick = () => {
+      if (window.TTS) {
+        if (S.ttsVoice !== null) TTS.voice(S.ttsVoice);
+        TTS.pitch(S.ttsPitch);
+        TTS.speak('بسم الله الرحمن الرحيم، الشروط والأركان والواجبات والمستحبات في فقه العبادات', S.ttsRate, 'preview');
+      } else if ('speechSynthesis' in window) {
+        const u = new SpeechSynthesisUtterance('بسم الله الرحمن الرحيم، الشروط والأركان والواجبات والمستحبات في فقه العبادات');
+        u.lang = 'ar-SA'; u.rate = S.ttsRate; u.pitch = S.ttsPitch;
+        window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+      } else toast('القراءة الصوتية غير متاحة');
+    };
+    $('stMoreVoices').onclick = () => { if (window.TTS && TTS.settings) TTS.settings(); else toast('افتح إعدادات تحويل النص إلى كلام في الهاتف'); };
+  }
+
+  // ====== FLOATING PILL BUILDER ======
+  function buildPill(id, label, onMinus, onPlus, onStop, icon, extraBtn) {
+    const p = $(id);
+    p.classList.remove('mini');
+    p.innerHTML = `<button class="p-min">➖</button><span class="p-lbl">${esc(label)}</span><button class="p-pls">➕</button>${extraBtn ? '<button class="p-ex">🎙</button>' : ''}<button class="p-stp">⏹</button><button class="mn">▾</button>`;
+    p.querySelector('.p-min').onclick = onMinus;
+    p.querySelector('.p-pls').onclick = onPlus;
+    p.querySelector('.p-stp').onclick = onStop;
+    if (extraBtn) p.querySelector('.p-ex').onclick = extraBtn;
+    const mn = p.querySelector('.mn');
+    mn.onclick = () => {
+      const m = p.classList.toggle('mini');
+      mn.textContent = m ? icon : '▾';
+    };
+    p.classList.add('show');
+  }
+  function setPillLabel(id, text) {
+    const s = $(id).querySelector('.p-lbl');
+    if (s) s.textContent = text;
+  }
+
+  // ====== AUTO SCROLL ======
+  let autoActive = false, autoPrevLayout = null, autoPos = 0, autoLast = 0;
+  function autoStep(now) {
+    if (!autoActive) return;
+    const ra = $('readerArea');
+    const dt = Math.min(0.1, (now - autoLast) / 1000);
+    autoLast = now;
+    if (Math.abs(ra.scrollTop - autoPos) > 4) autoPos = ra.scrollTop;
+    autoPos += dt * S.autoSpeed * 12;
+    ra.scrollTop = autoPos;
+    requestAnimationFrame(autoStep);
+  }
+  function startAuto() {
+    stopAuto();
+    autoActive = true;
+    autoPrevLayout = S.layout;
+    if (S.mode === 'full' && S.layout === 'flip') {
+      S.layout = 'scroll'; applyPrefs();
+      requestAnimationFrame(() => jumpToPage(S.pageIdx, true));
+    }
+    const ra = $('readerArea');
+    autoPos = ra.scrollTop;
+    autoLast = performance.now();
+    buildPill('autoPill', 'سرعة التمرير: ' + ar(S.autoSpeed),
+      () => { S.autoSpeed = Math.max(1, S.autoSpeed - 1); setPillLabel('autoPill', 'سرعة التمرير: ' + ar(S.autoSpeed)); save(); },
+      () => { S.autoSpeed = Math.min(15, S.autoSpeed + 1); setPillLabel('autoPill', 'سرعة التمرير: ' + ar(S.autoSpeed)); save(); },
+      stopAuto, '⇅', false
+    );
+    requestAnimationFrame(autoStep);
+    syncBackState();
+  }
+  function stopAuto() {
+    if (!autoActive) return;
+    autoActive = false;
+    $('autoPill').classList.remove('show');
+    if (autoPrevLayout && autoPrevLayout !== S.layout) {
+      S.layout = autoPrevLayout; applyPrefs();
+      if (S.mode === 'full') requestAnimationFrame(() => jumpToPage(S.pageIdx, true));
+    }
+    syncBackState();
+  }
+
+  // ====== TTS ENGINE (Native Android Bridge + Web Speech fallback) ======
+  let ttsActive = false, ttsParts = [], ttsPartIdx = 0, ttsPageIdx = 0, ttsGen = 0, ttsHlWrap = null;
+  function clearTtsHl() {
+    if (ttsHlWrap) { const w = ttsHlWrap; ttsHlWrap = null; w.style.opacity = '0'; setTimeout(() => w.remove(), 350); }
+  }
+  function drawTtsHl(part) {
+    clearTtsHl();
+    if (document.hidden) return;
+    const sec = part.el.closest('article');
+    if (!sec) return;
+    const o = sec.getBoundingClientRect();
+    const w = document.createElement('div');
+    w.className = 'tts-hl-wrap';
+    Array.from(part.range.getClientRects()).forEach(c => {
+      const i = document.createElement('i');
+      i.style.cssText = `left:${c.left - o.left + sec.scrollLeft - 3}px;top:${c.top - o.top + sec.scrollTop}px;width:${c.width + 6}px;height:${c.height}px`;
+      w.appendChild(i);
+    });
+    sec.appendChild(w);
+    w.offsetWidth;
+    w.style.opacity = '1';
+    ttsHlWrap = w;
+    const br = part.range.getBoundingClientRect();
+    if (!autoActive && (br.top < 90 || br.bottom > innerHeight - 150)) {
+      const box = (S.mode === 'full' && S.layout === 'flip') ? sec : $('readerArea');
+      box.scrollBy({ top: br.top - innerHeight * 0.32, behavior: 'smooth' });
+    }
+  }
+  function buildSentences(pi) {
+    const art = S.mode === 'full' ? $('readerArea').children[pi] : $('readerArea').children[0];
+    if (!art) return [];
+    const out = [];
+    art.querySelectorAll('.blk-h,.blk-b,.blk-s,.blk-sub,.blk-p,.blk-c,.blk-note,.blk-li').forEach(el => {
+      const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+      let node, s = '', map = [];
+      while ((node = walker.nextNode())) {
+        if (node.parentNode.closest('sup,.li-n')) continue;
+        map.push([node, s.length]);
+        s += node.data;
+      }
+      const at = p => { for (let k = map.length - 1; k >= 0; k--) if (map[k][1] <= p) return [map[k][0], p - map[k][1]]; return [map[0][0], 0]; };
+      const re = /[^.؟!؛]+[.؟!؛)]*|[.؟!؛]+/g;
+      let m;
+      while ((m = re.exec(s))) {
+        const a = m.index, b = a + m[0].length;
+        const txt = s.slice(a, b).trim();
+        if (!/[\u0621-\u064A0-9٠-٩]/.test(txt)) continue;
+        const range = document.createRange();
+        const x = at(a), y = at(b - 1);
+        try {
+          range.setStart(x[0], x[1]);
+          range.setEnd(y[0], Math.min(y[0].data.length, y[1] + 1));
+          out.push({ t: txt, range, el });
+        } catch(e){}
+      }
+    });
+    return out;
+  }
+  function stopNativeTTS() {
+    if (window.TTS && TTS.stop) TTS.stop();
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+  }
+  function ttsLabel() { return '🔊 السرعة: ' + ar(S.ttsRate.toFixed(2).replace(/0$/,'')).replace('.','٫'); }
+  function speakNext() {
+    if (!ttsActive) return;
+    if (ttsPartIdx >= ttsParts.length) {
+      if (S.mode === 'full' && ttsPageIdx < PAGES.length - 1) {
+        ttsPageIdx++;
+        if (!autoActive) jumpToPage(ttsPageIdx, false);
+        setTimeout(() => {
+          if (!ttsActive) return;
+          ttsParts = buildSentences(ttsPageIdx);
+          ttsPartIdx = 0;
+          speakNext();
+        }, 250);
+        return;
+      }
+      stopTTS(); toast('انتهت القراءة الصوتية'); return;
+    }
+    const p = ttsParts[ttsPartIdx];
+    drawTtsHl(p);
+    let txt = p.t;
+    if (document.hidden) {
+      while (ttsPartIdx + 1 < ttsParts.length && txt.length + ttsParts[ttsPartIdx + 1].t.length < 3200) {
+        txt += ' . ' + ttsParts[++ttsPartIdx].t;
+      }
+    }
+    const myGen = ++ttsGen;
+    if (window.TTS && TTS.speak) {
+      TTS.speak(txt, S.ttsRate, String(myGen));
+    } else if ('speechSynthesis' in window) {
+      const u = new SpeechSynthesisUtterance(txt);
+      u.lang = 'ar-SA'; u.rate = S.ttsRate; u.pitch = S.ttsPitch;
+      u.onend = () => { if (ttsActive && myGen === ttsGen) { ttsPartIdx++; speakNext(); } };
+      u.onerror = () => { if (ttsActive && myGen === ttsGen) stopTTS(); };
+      window.speechSynthesis.speak(u);
+    } else {
+      stopTTS(); toast('القراءة الصوتية تعمل داخل تطبيق أندرويد');
+    }
+  }
+  window.ttsDone = id => { if (ttsActive && id === String(ttsGen)) { ttsPartIdx++; speakNext(); } };
+  window.ttsFail = () => {
+    stopTTS();
+    toast('لا يوجد صوت عربي مثبت، سيتم فتح إعدادات الصوت');
+    if (window.TTS && TTS.settings) TTS.settings();
+  };
+  window.voicesReady = () => {
+    if ($('sheet').classList.contains('show') && $('stTestVoice')) {
+      const y = $('sheet').scrollTop; openSettingsSheet(); $('sheet').scrollTop = y;
+    }
+  };
+  function startTTS() {
+    ttsActive = true;
+    $('rTtsBtn').classList.add('on');
+    ttsPageIdx = S.pageIdx;
+    ttsParts = buildSentences(ttsPageIdx);
+    ttsPartIdx = 0;
+    if (window.TTS) {
+      TTS.pitch(S.ttsPitch);
+      if (S.ttsVoice !== null) TTS.voice(S.ttsVoice);
+    }
+    buildPill('ttsPill', ttsLabel(),
+      () => { S.ttsRate = Math.max(0.5, +(S.ttsRate - 0.25).toFixed(2)); save(); setPillLabel('ttsPill', ttsLabel()); stopNativeTTS(); speakNext(); },
+      () => { S.ttsRate = Math.min(2.0, +(S.ttsRate + 0.25).toFixed(2)); save(); setPillLabel('ttsPill', ttsLabel()); stopNativeTTS(); speakNext(); },
+      stopTTS, '🔊',
+      () => {
+        if (!window.TTS || !TTS.voices) return toast('لا تتوفر أصوات إضافية');
+        const n = TTS.voices();
+        if (n < 2) { toast('يوجد صوت عربي واحد فقط، افتح الإعدادات لتنزيل المزيد'); return TTS.settings(); }
+        S.ttsVoice = ((S.ttsVoice === null ? -1 : S.ttsVoice) + 1) % n;
+        save(); TTS.voice(S.ttsVoice);
+        setPillLabel('ttsPill', `صوت ${ar(S.ttsVoice + 1)} من ${ar(n)}`);
+        stopNativeTTS(); speakNext();
+      }
+    );
+    speakNext();
+    syncBackState();
+  }
+  function stopTTS() {
+    if (!ttsActive) return;
+    ttsActive = false; ttsGen++;
+    clearTtsHl();
+    stopNativeTTS();
+    $('rTtsBtn').classList.remove('on');
+    $('ttsPill').classList.remove('show');
+    syncBackState();
+  }
+
+  // ====== WIRE BUTTONS ======
+  $('covStartBtn').onclick = () => openFullReader(S.pageIdx);
+  $('covHomeBtn').onclick = () => showView('homeView', true);
+  $('homeCoverBtn').onclick = () => showView('coverView', false);
+  $('homeThemeBtn').onclick = () => {
+    const idx = THEMES.findIndex(t => t[1] === S.theme);
+    const next = THEMES[(idx + 1) % THEMES.length];
+    S.theme = next[1]; applyPrefs(); save();
+    toast('المظهر: ' + next[0]);
+  };
+  $('homeContinueBtn').onclick = () => openFullReader(S.pageIdx);
+  $('homeFullBookBtn').onclick = () => openFullReader(0);
+  $('qQuotesBtn').onclick = openQuotesSheet;
+  $('qQuizBtn').onclick = () => openQuizSheet();
+  $('qBmBtn').onclick = openBookmarksSheet;
+  $('qAboutBtn').onclick = openAboutSheet;
+  $('waContactBtn').onclick = openWhatsApp;
+
+  $('rHomeBtn').onclick = () => showView('homeView', false);
+  $('rTocBtn').onclick = openSectionsSheet;
+  $('rSearchBtn').onclick = openSearchSheet;
+  $('rMarkBtn').onclick = () => {
+    const i = S.bookmarks.indexOf(S.pageIdx);
+    if (i < 0) { S.bookmarks.push(S.pageIdx); toast('✓ حُفظت العلامة في «المحفوظات»'); }
+    else { S.bookmarks.splice(i, 1); toast('أُزيلت العلامة'); }
+    save(); updateBookmarkButton();
+  };
+  $('rTtsBtn').onclick = () => ttsActive ? stopTTS() : startTTS();
+  $('rMoreBtn').onclick = openMoreSheet;
+  $('rSetBtn').onclick = openSettingsSheet;
+  $('pageSlider').oninput = e => jumpToPage(+e.target.value, true);
+  $('pageBadge').onclick = openMoreSheet;
+
+  // ====== PHONE BACK BUTTON SUPPORT ======
+  function canGoBack() {
+    return $('sheet').classList.contains('show') || autoActive || ttsActive ||
+      document.body.classList.contains('zen') || currentView !== 'coverView';
+  }
+  function syncBackState() {
+    document.title = canGoBack() ? '1' : '0';
+  }
+  window.appBack = () => {
+    if ($('sheet').classList.contains('show')) closeSheet();
+    else if (autoActive) stopAuto();
+    else if (ttsActive) stopTTS();
+    else if (document.body.classList.contains('zen')) document.body.classList.remove('zen');
+    else if (currentView === 'readerView') showView('homeView', false);
+    else if (currentView === 'homeView') showView('coverView', false);
+    syncBackState();
+  };
+
+  // Boot
+  renderHome();
+  applyPrefs();
+  syncBackState();
+})();
+</script>
+</body>
+</html>

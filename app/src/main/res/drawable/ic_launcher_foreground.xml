@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Ornamental 8-point Islamic gold star frame -->
+    <path
+        android:strokeColor="#E2B85F"
+        android:strokeWidth="2.2"
+        android:fillColor="#114035"
+        android:pathData="M54,20 L64,30 L78,30 L78,44 L88,54 L78,64 L78,78 L64,78 L54,88 L44,78 L30,78 L30,64 L20,54 L30,44 L30,30 L44,30 Z"/>
+    <!-- Open book icon in gold -->
+    <path
+        android:fillColor="#F4D382"
+        android:pathData="M54,44 C49,40 42,39 36,41 L36,66 C42,64 49,65 54,69 C59,65 66,64 72,66 L72,41 C66,39 59,40 54,44 Z M39,44 C44,43 49,44 52.5,46.8 L52.5,64.8 C49,62.3 44,61.6 39,62.7 Z M69,62.7 C64,61.6 59,62.3 55.5,64.8 L55.5,46.8 C59,44 64,43 69,44 Z"/>
+    <!-- Tiny diamond ornament above book -->
+    <path
+        android:fillColor="#E2B85F"
+        android:pathData="M54,31 L57.5,34.5 L54,38 L50.5,34.5 Z"/>
+</vector>
